@@ -10,7 +10,7 @@ export default function Projects() {
         path="/projects/"
       />
       <h1 className="title">Built<span className="acc">.</span></h1>
-      <p className="lede">Personal projects with the stack on each. Research papers and presentations below.</p>
+      <p className="lede">Personal projects with the stack on each. Research and presentations below.</p>
       <div className="rows">
         {PROJECTS.map((p, i) => (
           <div className="row" key={p.title} style={{ animationDelay: stagger(i) }}>

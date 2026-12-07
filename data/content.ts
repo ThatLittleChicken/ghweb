@@ -42,7 +42,7 @@ export type LabeledLink = [label: string, href: string];
 export const INTRO: [string, string, string] = [
   "Computer Science @ Brigham Young University.",
   "",
-  "Looking for software engineering roles and grad school.",
+  " Looking for software engineering roles and grad school.",
 ];
 
 export const NAV: LabeledLink[] = [

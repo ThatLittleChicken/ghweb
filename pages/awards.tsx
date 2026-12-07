@@ -6,7 +6,7 @@ export default function Awards() {
     <main className="page">
       <Seo
         title="Awards | Gent Yong"
-        description="22 awards from science fairs and competitions, from ASEAN science projects to the Malaysian Computing Challenge, 2016–2021."
+        description="Awards from competitions and science fairs."
         path="/awards/"
       />
       <h1 className="title">Won<span className="acc">.</span></h1>

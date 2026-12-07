@@ -6,7 +6,7 @@ export default function Education() {
     <main className="page">
       <Seo
         title="Education | Gent Yong"
-        description="BS in Computer Science at Brigham Young University (Dec 2026) with a math minor — 3.98 GPA, honors, coursework and skills."
+        description="BS in Computer Science at Brigham Young University with a math minor."
         path="/education/"
       />
       <h1 className="title">Studied<span className="acc">.</span></h1>

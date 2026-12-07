@@ -6,11 +6,11 @@ export default function Experience() {
     <main className="page">
       <Seo
         title="Experience | Gent Yong"
-        description="Research and industry experience of Gent Yong: RL research at BYU labs, an AWS event pipeline internship at Partner.Co, web development and more."
+        description="Research and industry experience of Gent Yong: Research at BYU labs, software development and more."
         path="/experience/"
       />
       <h1 className="title">Work<span className="acc">.</span></h1>
-      <p className="lede">Research and web work at BYU, plus a summer in industry. Most recent first.</p>
+      <p className="lede">Work experience. Most recent first.</p>
       <div className="rows">
         {JOBS.map((j, i) => (
           <div className="row" key={j.title} style={{ animationDelay: stagger(i) }}>

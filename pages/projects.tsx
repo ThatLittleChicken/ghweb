@@ -6,7 +6,7 @@ export default function Projects() {
     <main className="page">
       <Seo
         title="Projects | Gent Yong"
-        description="Projects and research by Gent Yong — a serverless ChatGPT wrapper, DQN network rewiring research, a department arcade game — plus papers and talks."
+        description="Personal projects and research."
         path="/projects/"
       />
       <h1 className="title">Built<span className="acc">.</span></h1>

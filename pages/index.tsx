@@ -199,7 +199,7 @@ export default function Home({ loaderDone }: { loaderDone?: boolean }) {
     <main className="page">
       <Seo
         title="Gent Yong"
-        description="Personal website of Gent Yong, undergraduate researcher studying Computer Science at Brigham Young University."
+        description="Personal website of Gent Yong"
         path="/"
       />
       <div className="hero">

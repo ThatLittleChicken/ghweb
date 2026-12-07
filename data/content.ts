@@ -40,9 +40,9 @@ export interface Photo {
 export type LabeledLink = [label: string, href: string];
 
 export const INTRO: [string, string, string] = [
-  "Computer Science senior @ Brigham Young University. Graduating ",
-  "Dec 2026",
-  ", looking for SWE roles and grad school.",
+  "Computer Science @ Brigham Young University.",
+  "",
+  "Looking for software engineering roles and grad school.",
 ];
 
 export const NAV: LabeledLink[] = [
